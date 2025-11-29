@@ -1,0 +1,6 @@
+# Виртуальное окружение
+.venv
+# Конфиги Obsidian
+.obsidian
+# Генерируемые данные
+data/results/
